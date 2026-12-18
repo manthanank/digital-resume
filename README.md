@@ -1,9 +1,10 @@
 # Manthan Ankolekar's Digital Resume
 
-A clean, responsive digital resume built with HTML, CSS, and JavaScript.
+A lightweight, responsive digital CV built with vanilla HTML, CSS, and JavaScript as a companion to **[manthanank.dev](https://manthanank.dev)**.
 
 ## Features
 
-- Dark/Light mode toggle
-- Mobile responsive design
-- Comprehensive overview of skills, experience, and projects
+- Accessible dark/light theme toggle (`type="button"` with `aria-pressed`)
+- Canonical and Open Graph metadata pointing to `manthanank.dev` (`noindex, follow`)
+- Person JSON-LD structured data
+- Mobile responsive layout covering skills, work history, education, and projects
